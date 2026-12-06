@@ -1,0 +1,338 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#12002b,#35005e,#7200a8,#210039);
+    color: white;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.container{
+    width: 90%;
+    max-width: 550px;
+    padding: 40px 25px;
+    background: rgba(255,255, 255, 0.08);
+    border: 1px solid rgba(255,255, 255, 0.2);
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow:0 0 40px rgba(190,80,255, 0.3);
+    z-index: 2;
+}
+
+.small-text{
+    color: #e5b5ff;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1{
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+button{
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #a020f0, #e5aaff);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #b84dff;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 35px #e5aaff;
+}
+.hidden{
+    display: none;
+}
+
+#letter{
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 18px;
+    background: rgba(180,100,255, 0.15);
+    border: 1px solid #d69aff;
+    line-height: 1.8;
+}
+
+#letter h2{
+    color: #e8baff;
+    margin-bottom: 15px;
+}
+
+#letter p{
+    font-size: 16px;
+}
+
+.heart{
+    position: fixed;
+    bottom: -30px;
+    color: #e5aaff;
+    animation: floatUp 6s linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes floatUp{
+    to{
+        transform: translate(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Magical welcome animation */
+
+.glow {
+    animation: glowing 2s infinite alternate;
+}
+
+@keyframes glowing {
+    from {
+        text-shadow: 0 0 10px #c77dff,
+                     0 0 20px #a020f0;
+        transform: scale(1);
+    }
+
+    to {
+        text-shadow: 0 0 25px #ffffff,
+                     0 0 45px #d580ff;
+        transform: scale(1.04);
+    }
+}
+
+.container {
+    animation: entrance 1.5s ease;
+}
+
+@keyframes entrance {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#proposal {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(190, 100, 255, 0.15);
+    border: 1px solid #d69aff;
+    animation: entrance 1s ease;
+}
+
+.question {
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+#thinkButton {
+    margin: 10px;
+    background: linear-gradient(45deg, #4b176e, #8e44ad);
+}
+
+#answer {
+    margin-top: 20px;
+    color: #f0c5ff;
+}
+
+/* Purple galaxy atmosphere */
+
+body {
+    background:
+        radial-gradient(circle at 20% 20%, #6a1b9a 0%, transparent 35%),
+        radial-gradient(circle at 80% 80%, #4a148c 0%, transparent 40%),
+        linear-gradient(135deg, #090014, #21003d, #100020);
+    background-attachment: fixed;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 70% 60%, #e1aaff, transparent),
+        radial-gradient(3px 3px at 40% 80%, white, transparent),
+        radial-gradient(2px 2px at 90% 20%, #d580ff, transparent);
+    background-size: 200px 200px;
+    animation: stars 8s linear infinite;
+    opacity: 0.8;
+    z-index: 0;
+}
+
+@keyframes stars {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-100px);
+    }
+}
+
+/* Our love story */
+
+.love-story {
+    margin-top: 30px;
+    padding: 30px 20px;
+    border-radius: 25px;
+    background: linear-gradient(
+        145deg,
+        rgba(150, 50, 220, 0.25),
+        rgba(50, 0, 90, 0.5)
+    );
+    border: 1px solid #d69aff;
+    box-shadow: 0 0 30px rgba(180, 80, 255, 0.2);
+}
+
+.big-heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.love-story h2 {
+    color: #e8baff;
+    margin: 15px 0;
+}
+
+.love-story p {
+    line-height: 1.9;
+    margin: 15px 0;
+}
+
+.love-story h3 {
+    color: #f3caff;
+    margin-top: 25px;
+}
+
+.ending {
+    color: #e8baff;
+    font-style: italic;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+/* Romantic photo gallery */
+
+.gallery {
+    margin-top: 35px;
+}
+
+.gallery h2 {
+    color: #e8baff;
+    margin-bottom: 25px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.photo-card {
+    padding: 12px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #d69aff;
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(180,80,255,0.2);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.photo-card h3 {
+    color: #e8baff;
+    margin-top: 12px;
+}
+
+.photo-card p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+@media (max-width: 400px) {
+    .photo-card img {
+        height: 140px;
+    }
+}
+
+/* Final romantic screen */
+
+.final-screen {
+    margin-top: 35px;
+    padding: 35px 20px;
+    border-radius: 25px;
+    background: linear-gradient(
+        135deg,
+        rgba(90, 0, 150, 0.5),
+        rgba(20, 0, 45, 0.8)
+    );
+    border: 1px solid #e0aaff;
+    box-shadow: 0 0 35px rgba(180, 80, 255, 0.3);
+}
+
+.final-heart {
+    font-size: 75px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.final-screen h2 {
+    font-size: 32px;
+    color: #efcaff;
+    margin: 20px 0;
+    text-shadow: 0 0 15px #d580ff;
+}
+
+.final-screen p {
+    line-height: 1.9;
+    margin: 18px 0;
+}
+
+.final-screen h3 {
+    color: #e8baff;
+    margin-top: 25px;
+}
+
+.signature {
+    margin-top: 30px;
+    font-style: italic;
+    color: #e5aaff;
+}
+
+.last-message {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #f1caff;
+}
